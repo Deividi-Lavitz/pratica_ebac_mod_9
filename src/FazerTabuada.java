@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class FazerTaboada {
+public class FazerTabuada {
 
     public static void fazerTabuada(int num){
         int contador = 1;
